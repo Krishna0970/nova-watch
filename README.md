@@ -99,6 +99,10 @@ The website is designed to work across:
 - Tablets
 - Mobile phones
 
+## 🌐 Live Demo
+
+[Visit NOVA WATCH](https://nova-watch-three.vercel.app/)
+
 ## 🔗 GitHub Repository
 
 [View NOVA WATCH on GitHub](https://github.com/Krishna0970/nova-watch)

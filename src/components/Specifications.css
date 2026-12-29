@@ -1,0 +1,79 @@
+
+.specifications {
+    padding: 80px 8%;
+    background: #080812;
+}
+
+.specifications h2 {
+    text-align: center;
+    color: white;
+    font-size: clamp(28px, 3vw, 36px);
+    margin-bottom: 45px;
+}
+
+.specs-container {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.spec-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background: #12121f;
+    border: 1px solid #29243b;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.spec-card:hover {
+    border-color: #a020f0;
+    transform: translateY(-4px);
+}
+
+.spec-card h3 {
+    color: #aaaabb;
+    font-size: 16px;
+}
+
+.spec-card p {
+    color: #c78aff;
+    font-size: 15px;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .specifications {
+        padding: 45px 20px;
+    }
+
+    .specs-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .spec-card {
+        padding: 18px;
+    }
+
+    .specifications h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 380px) {
+    .specifications {
+        padding: 35px 15px;
+    }
+
+    .spec-card h3,
+    .spec-card p {
+        font-size: 13px;
+    }
+}

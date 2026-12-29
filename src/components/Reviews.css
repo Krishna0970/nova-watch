@@ -1,0 +1,111 @@
+
+.reviews-section {
+    padding: 80px 8%;
+    background: #0c0c18;
+}
+
+.reviews-section h1 {
+    text-align: center;
+    color: white;
+    font-size: clamp(26px, 3vw, 36px);
+    margin-bottom: 45px;
+}
+
+.reviews-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.review-card {
+    min-width: 0;
+    background: #12121f;
+    border: 1px solid #29243b;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    border-color: #a020f0;
+    box-shadow: 0 10px 30px rgba(160, 32, 240, 0.15);
+}
+
+.review-card h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.review-card .role {
+    color: #aaaabb;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.review-card .rating {
+    margin-bottom: 15px;
+}
+
+.review-card .comment {
+    color: #c5c5d0;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    .reviews-section {
+        padding: 60px 6%;
+    }
+
+    .reviews-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .review-card {
+        padding: 25px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .reviews-section {
+        padding: 45px 20px;
+    }
+
+    .reviews-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .reviews-section h1 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .review-card {
+        padding: 25px 20px;
+    }
+
+    .review-card h3 {
+        font-size: 18px;
+    }
+
+    .review-card .comment {
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+    .reviews-section {
+        padding: 35px 15px;
+    }
+
+    .review-card {
+        padding: 20px 16px;
+    }
+}

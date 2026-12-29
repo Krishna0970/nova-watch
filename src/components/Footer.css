@@ -1,0 +1,114 @@
+
+.footer {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(180px, 0.6fr);
+    gap: 48px;
+    overflow: hidden;
+    padding: 64px 8% 24px;
+    border-top: 1px solid #29243b;
+    background:
+        radial-gradient(ellipse at 12% 0%, rgba(160, 32, 240, 0.12), transparent 42%),
+        #0c0c18;
+}
+
+.brand-section h2 {
+    margin-bottom: 12px;
+    color: #fff;
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.brand-section p {
+    color: #aaaabb;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.footer .online-platforms {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer .online-platforms h3 {
+    margin-bottom: 4px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.footer .online-platforms a {
+    color: #aaaabb;
+    font-size: 15px;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer .online-platforms a:hover {
+    color: #c77dff;
+    transform: translateX(4px);
+}
+
+.footer .online-platforms a:focus-visible {
+    border-radius: 2px;
+    outline: 2px solid #c77dff;
+    outline-offset: 4px;
+}
+
+.footer .footer-bottom {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    padding-top: 20px;
+    border-top: 1px solid #29243b;
+    color: #777788;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .footer {
+        padding: 55px 6% 22px;
+        gap: 35px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 45px 7% 20px;
+    }
+
+    .footer .online-platforms {
+        gap: 14px;
+    }
+
+    .footer .footer-bottom {
+        margin-top: 0;
+        font-size: 12px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+    .footer {
+        padding: 35px 20px 18px;
+    }
+
+    .brand-section h2 {
+        font-size: 23px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .footer .online-platforms a {
+        transition: none;
+    }
+}
